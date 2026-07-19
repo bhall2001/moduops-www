@@ -10,3 +10,5 @@ export {
   type WorkOrder,
   type CarType,
 } from './types';
+export { useModuleList, type UseAsyncResult } from './useModuleList';
+export { useModule } from './useModule';
