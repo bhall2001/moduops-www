@@ -1,0 +1,40 @@
+{
+  "module": {
+    "id": "mod-albany-junction",
+    "name": "Albany Junction",
+    "short_name": "ALB",
+    "owner": "Bob Jones",
+    "city": "Albany",
+    "state": "New York",
+    "size": "medium",
+    "description": "A junction module in the Boston area network.",
+    "isYard": false
+  },
+  "workorder": [],
+  "carType": [],
+  "consignee": [
+    {
+      "id": "con-3",
+      "moduleId": "mod-albany-junction",
+      "name": "Albany Supply"
+    }
+  ],
+  "spot": [
+    {
+      "id": "spot-2",
+      "moduleId": "mod-albany-junction",
+      "track": 1,
+      "spot": "B1",
+      "length": 30,
+      "direction": "out"
+    },
+    {
+      "id": "spot-3",
+      "moduleId": "mod-albany-junction",
+      "track": 2,
+      "spot": "B2",
+      "length": 30,
+      "direction": "in"
+    }
+  ]
+}

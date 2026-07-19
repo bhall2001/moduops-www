@@ -1,0 +1,59 @@
+{
+  "module": {
+    "id": "mod-boston-yard",
+    "name": "Boston Yard",
+    "short_name": "BOS",
+    "owner": "Alice Smith",
+    "city": "Boston",
+    "state": "Massachusetts",
+    "size": "large",
+    "description": "A large classification yard.",
+    "isYard": true
+  },
+  "workorder": [
+    {
+      "id": "wo-1",
+      "moduleId": "mod-boston-yard",
+      "spotId": "spot-1",
+      "consigneeId": "con-1",
+      "carId": "car-1",
+      "direction": "in",
+      "spot": "A1",
+      "track": 1,
+      "cpw": 2,
+      "active": true
+    }
+  ],
+  "carType": [
+    {
+      "id": "ct-1",
+      "code": "XM",
+      "short": "Box",
+      "description": "Boxcar",
+      "class": "freight",
+      "length": 50
+    }
+  ],
+  "consignee": [
+    {
+      "id": "con-1",
+      "moduleId": "mod-boston-yard",
+      "name": "Boston Freight Co"
+    },
+    {
+      "id": "con-2",
+      "moduleId": "mod-boston-yard",
+      "name": "Harbor Warehouse"
+    }
+  ],
+  "spot": [
+    {
+      "id": "spot-1",
+      "moduleId": "mod-boston-yard",
+      "track": 1,
+      "spot": "A1",
+      "length": 40,
+      "direction": "in"
+    }
+  ]
+}

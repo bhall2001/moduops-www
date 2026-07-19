@@ -1,0 +1,17 @@
+{
+  "module": {
+    "id": "mod-toronto-terminal",
+    "name": "Toronto Terminal",
+    "short_name": "TOR",
+    "owner": "Alice Smith",
+    "city": "Toronto",
+    "state": "Ontario",
+    "size": "large",
+    "description": "Terminal facility.",
+    "isYard": true
+  },
+  "workorder": [],
+  "carType": [],
+  "consignee": [],
+  "spot": []
+}

@@ -1,0 +1,4 @@
+{
+  "somethingElse": true,
+  "note": "This file has no 'module' key and must be skipped by the loader."
+}
