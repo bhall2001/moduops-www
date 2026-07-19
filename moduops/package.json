@@ -4,8 +4,6 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "fetch-xchange": "node scripts/fetch-xchange-data.js",
-    "prebuild": "pnpm fetch-xchange",
     "start": "docusaurus start",
     "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",

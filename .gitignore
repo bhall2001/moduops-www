@@ -25,6 +25,18 @@ yarn-error.log*
 .sst
 .build
 
+# Xchange data (cloned repo and processed files)
+moduops/.xchange-data/
 
+# Python
+api/.venv/
+api/__pycache__/
+api/**/__pycache__/
+api/.pytest_cache/
+*.pyc
+.uv/
 
 .vscode/
+
+# SET worktrees
+.worktrees/
