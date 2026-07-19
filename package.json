@@ -11,16 +11,20 @@
     "remove": "sst remove --stage=dev",
     "remove:prod": "sst remove --stage=production",
     "start:moduops": "pnpm --filter moduops start",
+    "start:api": "cd api && uv run uvicorn api.main:app --reload --port 8000",
+    "test": "pnpm test:api && pnpm --filter moduops test",
+    "test:api": "cd api && uv run pytest",
+    "fetch-xchange": "pnpm --filter moduops fetch-xchange",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.2",
-    "@types/aws-lambda": "^8.10.152",
-    "@types/node": "^24.3.0",
-    "typescript": "^5.9.2"
+    "@tsconfig/node22": "^22.0.5",
+    "@types/aws-lambda": "^8.10.162",
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "moduops": "workspace:*",
-    "sst": "^3.17.10"
+    "sst": "^3.19.3"
   }
 }
