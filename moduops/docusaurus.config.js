@@ -22,6 +22,12 @@ const config = {
     locales: ['en'],
   },
 
+  customFields: {
+    xchangeApiUrl: process.env.XCHANGE_API_URL || 'http://localhost:8000',
+  },
+
+  plugins: ['./src/plugins/xchange-plugin'],
+
   presets: [
     [
       'classic',
@@ -71,13 +77,7 @@ const config = {
             to: '/docs/tutorial',
           },
           { to: '/blog', label: 'Blog', position: 'left' },
-          // {
-          //   type: 'doc',
-          //   docId: 'tutorial/intro',
-          //   position: 'left',
-          //   label: 'Tutorial',
-          //   to: '/docs/tutorial',
-          // },
+          { to: '/xchange', label: 'Xchange', position: 'left' },
           {
             href: 'https://github.com/bhall2001/moduops-www',
             label: 'GitHub',
