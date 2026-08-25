@@ -2,6 +2,10 @@
 
 Introducing the ModuOps Xchange, a groundbreaking feature offering users access to a shared repository of modules from around the globe. By leveraging this platform, ModuOps users can seamlessly integrate modules into their layouts, enriching their model railroading experiences.
 
+:::tip Browse Modules Online
+**[Browse the ModuOps Xchange](/xchange)** to explore available modules, search by name or location, and download module files directly.
+:::
+
 ## How it works
 
 Modules are contributed to the Xchange by sending module files to Bob Hall via email or by submitting pull requests to the ModuOps Xchange Github repository. These modules are then accessible for addition to any layout within ModuOps.

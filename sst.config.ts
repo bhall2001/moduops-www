@@ -11,6 +11,40 @@ export default $config({
     };
   },
   async run() {
+    // ModuOps Xchange API (FastAPI on Lambda)
+    const api = new sst.aws.ApiGatewayV2('XchangeApi', {
+      domain: {
+        name:
+          $app.stage === 'production'
+            ? 'api.moduops.com'
+            : `api-${$app.stage}.moduops.com`,
+      },
+      cors: {
+        allowOrigins:
+          $app.stage === 'production'
+            ? ['https://moduops.com', 'https://www.moduops.com']
+            : ['https://' + $app.stage + '.moduops.com', 'http://localhost:3000'],
+        allowMethods: ['GET', 'OPTIONS'],
+        allowHeaders: ['Content-Type'],
+      },
+    });
+
+    // FastAPI Lambda handler - routes all requests through Mangum
+    api.route('GET /', {
+      handler: 'api/src/api/main.handler',
+      runtime: 'python3.12',
+      timeout: '30 seconds',
+      memory: '512 MB',
+    });
+
+    api.route('GET /{proxy+}', {
+      handler: 'api/src/api/main.handler',
+      runtime: 'python3.12',
+      timeout: '30 seconds',
+      memory: '512 MB',
+    });
+
+    // Static site (Docusaurus)
     new sst.aws.StaticSite('moduops-www', {
       domain: {
         name:
@@ -24,6 +58,13 @@ export default $config({
         command: 'pnpm run build',
         output: 'build',
       },
+      environment: {
+        VITE_XCHANGE_API_URL: api.url,
+      },
     });
+
+    return {
+      api: api.url,
+    };
   },
 });
