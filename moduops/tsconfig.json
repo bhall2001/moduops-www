@@ -1,0 +1,9 @@
+{
+  "extends": "@docusaurus/tsconfig",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "noEmit": true
+  },
+  "include": ["src/", "docusaurus.config.js", "sidebars.js"],
+  "exclude": [".docusaurus/", "build/", "node_modules/", "scripts/"]
+}

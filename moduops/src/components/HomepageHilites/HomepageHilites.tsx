@@ -71,7 +71,7 @@ function Feature({ title, description }: HiliteItem) {
   );
 }
 
-export default function HomepageHilites(): JSX.Element {
+export default function HomepageHilites(): React.JSX.Element {
   return (
     <section className={styles.features}>
       <div className="container">

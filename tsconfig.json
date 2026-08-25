@@ -9,5 +9,6 @@
     "isolatedModules": true,
     "noEmit": true
   },
-  "exclude": ["packages", "node_modules"]
+  "include": ["sst.config.ts", "sst-env.d.ts"],
+  "exclude": ["node_modules", "moduops", "api", ".sst", ".worktrees"]
 }
