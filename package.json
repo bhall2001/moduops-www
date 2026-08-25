@@ -2,7 +2,9 @@
   "name": "moduops-www",
   "version": "0.0.0",
   "private": true,
+  "packageManager": "pnpm@10.33.2",
   "scripts": {
+    "preinstall": "npx only-allow pnpm",
     "build": "sst build",
     "console": "sst console",
     "deploy": "sst deploy --stage=dev",
@@ -11,16 +13,20 @@
     "remove": "sst remove --stage=dev",
     "remove:prod": "sst remove --stage=production",
     "start:moduops": "pnpm --filter moduops start",
-    "typecheck": "tsc --noEmit"
+    "start:api": "cd api && uv run uvicorn api.main:app --reload --port 8000",
+    "test:api": "cd api && uv run pytest",
+    "fetch-xchange": "pnpm --filter moduops fetch-xchange",
+    "typecheck": "tsc --noEmit && pnpm --filter moduops typecheck"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.2",
-    "@types/aws-lambda": "^8.10.152",
-    "@types/node": "^24.3.0",
-    "typescript": "^5.9.2"
+    "@docusaurus/tsconfig": "3.8.1",
+    "@tsconfig/node22": "^22.0.5",
+    "@types/aws-lambda": "^8.10.162",
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "moduops": "workspace:*",
-    "sst": "^3.17.10"
+    "sst": "^3.19.3"
   }
 }

@@ -1,6 +1,11 @@
 # Dependencies
 node_modules
 
+# npm/yarn lockfiles - this repo is pnpm-only, install from root
+package-lock.json
+**/package-lock.json
+yarn.lock
+
 # Production
 /build
 
@@ -25,6 +30,23 @@ yarn-error.log*
 .sst
 .build
 
+# Xchange data (cloned repo and processed files)
+moduops/.xchange-data/
+moduops/static/xchange-data/
 
+# Python
+api/.venv/
+api/__pycache__/
+api/**/__pycache__/
+api/.pytest_cache/
+*.pyc
+.uv/
 
 .vscode/
+
+# SET worktrees
+.worktrees/
+
+# Agent tooling - machine-specific (CLAUDE.md is tracked)
+.claude/
+.serena/
