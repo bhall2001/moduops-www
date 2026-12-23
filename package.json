@@ -16,9 +16,9 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.6",
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^24.19.2",
+    "@tsconfig/node22": "^22.0.8",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^24.19.5",
     "typescript": "^5.9.3"
   },
   "dependencies": {

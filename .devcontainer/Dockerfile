@@ -1,5 +1,5 @@
 # keep in sync with .nvmrc
-FROM node:24.19.0-bookworm
+FROM node:24.24.0-bookworm
 
 ARG PNPM_VERSION=11.24.0
 
