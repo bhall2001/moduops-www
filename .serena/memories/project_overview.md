@@ -10,13 +10,13 @@ ModuOps website is a static documentation and blog site for the ModuOps model ra
 - **Package Manager**: pnpm 11 (monorepo structure)
 - **Deployment**: SST v3 (AWS StaticSite)
 - **Cloud Provider**: AWS (us-east-2 region)
-- **Node.js**: 24.19.0 (`.nvmrc`); `moduops` package declares `engines.node >=22.0`
+- **Node.js**: 24.24.0 (`.nvmrc`); `moduops` package declares `engines.node >=22.0`
 
 ## Development Environment
 Primary dev environment is the **devcontainer** (`.devcontainer/`), not the macOS
 host. See [devcontainer notes](#devcontainer) in `suggested_commands`.
 
-- Image: `node:24.19.0-bookworm`, pnpm 11.24.0, user `node`, workspace `/workspace`
+- Image: `node:24.24.0-bookworm`, pnpm 11.24.0, user `node`, workspace `/workspace`
 - Deploys from macOS fail on an SST/StaticSite upload bug — deploy from the
   container or via CI.
 
