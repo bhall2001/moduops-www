@@ -109,7 +109,7 @@ const config = {
         style: 'dark',
         links: [
           { label: 'Privacy Policy', to: '/privacy' },
-          { label: 'Terms of Use', to: '/terms' },
+          { label: 'Terms of Service', to: '/terms' },
         ],
         // links: [
         //   {
