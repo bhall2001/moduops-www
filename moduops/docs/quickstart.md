@@ -124,7 +124,7 @@ See [Trainlists](trainlists.md) for details on engines, formats, and options.
 The Trainlists screen with a generated trainlist in the preview.
 :::
 
-Take the trainlist to your layout and get to work ;-)
+Take the trainlist to your layout and get to work. No car cards needed ;-)
 
 ## Changes from version 5
 

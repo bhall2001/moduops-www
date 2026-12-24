@@ -28,7 +28,7 @@ sidebar_label: Terminology
 
 **Length Unit & Scale** - each layout records lengths in a unit (feet, centimeters, meters or generic units) at a model scale. Set on the [Layout](layout.md) screen.
 
-**Trainlist** - a list of work for a given train.
+**Trainlist** - a list of work for a given train. Takes the place of car cards and waybills.
 
 **Train Job Overview** - general comments about the train and work it will perform.
 

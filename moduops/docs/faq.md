@@ -7,6 +7,14 @@ slug: /faq
 
 # FAQ
 
+## Do I need car cards or waybills?
+
+No. ModuOps schedules car types rather than individual cars, so there is nothing to track car by car. A trainlist or switch list tells the crew which car types to set out and where. If the work calls for a boxcar, any boxcar will do.
+
+## I already use car cards. What changes?
+
+Your crews work from one printed list per train instead of a stack of cards. You no longer have to match cards to cars before a session or turn waybills after it. The trade off is that ModuOps does not follow a specific car by its reporting marks. If following individual cars is the part you enjoy most, car cards may still be the better fit.
+
 ## Why do origins not show any cars when I select one on the Origins screen?
 
 The Origins screen only lists drop zones marked `Train Origin/Terminus` that a train departs from. If the list is empty, set a train's `Departure` to one of those drop zones. If an origin is listed but has no cars, the trains leaving it have no equipment requests with Demand on their routes. See [Origins](origins.md).

@@ -14,7 +14,7 @@
 
 **Cars Per Week (CPW)** - a number used for weighted averaging. A higher number increases the probability that the equipment request is selected when a train is being scheduled.
 
-**Trainlist** - a list of work for a given train.
+**Trainlist** - a list of work for a given train. Takes the place of car cards and waybills.
 
 **Train Job Overview** - general comments about the train and work it will perform. This is not displayed on the trainlist.
 

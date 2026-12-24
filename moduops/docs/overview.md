@@ -25,6 +25,19 @@ ModuOps is a random car type generator. The software essentially takes a list of
 
 The strict rules associated with reporting marks adds significant effort to an Operating Session. The administrative overhead to maintain car reporting marks takes a tremendous amount of time. In fact, the time invested in this task alone typically exceeds the life-span of the layout by many factors.
 
+## No Car Cards
+
+The goal of ModuOps is to lower the administrative overhead of operations while keeping the operations realistic. With ModuOps there is no need to:
+
+- Make a car card for every car on the layout.
+- Write up waybills, then turn or replace them between sessions.
+- Sort cards into boxes and match them to cars before a session starts.
+- Track down the missing card or the car that isn't where its card says it is.
+
+What's left is the fun part. Consignees still need specific car types at specific spots, and crews still work a train across the layout from a printed trainlist or switch list. Any car of the right type will do.
+
+You do need to describe your layout once: the towns, consignees, drop zones and trains. After that, getting ready for a session is mostly printing.
+
 ## Best Practices
 
 ModuOps requires a sourcing yard sending cars to Consignees. Large layouts can be split into Districts with regional yards acting as the source of cars for an area of the Layout. It is even possible to simulate transfers between yards by making the yard itself a Consignee.

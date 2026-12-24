@@ -6,7 +6,7 @@ sidebar_label: Trainlists
 
 # Trainlists
 
-Trainlists guide crew members operating trains on the layout. Acting as a script, a trainlist walks the crew through their job step by step, so crews of every skill level can work a train successfully, even in a busy train show setting.
+Trainlists guide crew members operating trains on the layout. Acting as a script, a trainlist walks the crew through their job step by step, so crews of every skill level can work a train successfully, even in a busy train show setting. There are no car cards or waybills to carry. Everything the crew needs is on the trainlist.
 
 Each trainlist starts with the layout name, the train symbol and name, the departure yard, the train length and any crew instructions. As the train moves along its route, the trainlist shows the work to do at each Module/Town: which cars to set out (or pick up) and at which drop zone. Train orders print in their place along the route. The trainlist ends with termination instructions, the terminating yard and space for the crew's comments.
 
