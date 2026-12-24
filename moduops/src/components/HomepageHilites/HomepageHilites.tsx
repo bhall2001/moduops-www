@@ -8,7 +8,7 @@ type HiliteItem = {
   badge?: string;
 };
 
-const V6 = 'Coming in v6';
+const V6 = 'New in v6';
 
 const HiliteList: HiliteItem[] = [
   {
@@ -128,7 +128,7 @@ function Feature({ title, description, badge }: HiliteItem) {
       <div className="text--left padding-horiz--md padding-bottom--lg">
         <h3>
           {title}
-          {badge && <span className={clsx('badge badge--primary', styles.badge)}>{badge}</span>}
+          {badge && <span className={clsx('badge badge--danger', styles.badge)}>{badge}</span>}
         </h3>
         <p>{description}</p>
       </div>
