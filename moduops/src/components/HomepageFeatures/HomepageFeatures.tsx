@@ -23,7 +23,7 @@ const FeatureList: FeatureItem[] = [
     Svg: require('@site/static/img/moduops-pc.svg').default,
     description: (
       <>
-        Spend your time running trains, not managing paperwork. No car cards to fill out, sort or lose, and no staging cars before a session.
+        Designed with modern user interface elements makes the software a joy to use.
       </>
     ),
   },

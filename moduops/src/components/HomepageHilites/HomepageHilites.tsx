@@ -13,13 +13,9 @@ const V6 = 'Coming in v6';
 const HiliteList: HiliteItem[] = [
   {
     title: 'No car cards',
+    badge: V6,
     description:
       'ModuOps schedules car types, not individual cars. There are no car cards or waybills to write up, sort or put back in order. Each crew gets one printed list with all of their work.',
-  },
-  {
-    title: 'Ready when you are',
-    description:
-      'No need to stage the layout before a session. Start with cars wherever they are. When a crew makes a mistake, a later train cleans it up.',
   },
   {
     title: 'Pull & Drop Ops',
@@ -68,6 +64,11 @@ const HiliteList: HiliteItem[] = [
     badge: V6,
     description:
       'Open a version 5 layout and it is copied to the new format automatically. Your original file is left untouched. A few terms were renamed based on user feedback, such as Cars/Week to Demand.',
+  },
+  {
+    title: 'Ready when you are',
+    description:
+      'No need to stage the layout before a session. Start with cars wherever they are. When a crew makes a mistake, a later train cleans it up.',
   },
   {
     title: 'Car types',

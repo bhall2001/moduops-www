@@ -12,7 +12,7 @@ export default function Home(): JSX.Element {
   return (
     <Layout
       title={`${siteConfig.title}`}
-      description="ModuOps (pronounced 'mod-you-ops') is model railroad operations software. Prototypical operations with no car cards to manage."
+      description="ModuOps (pronounced 'mod-you-ops') is model railroad operations software"
     >
       <HomepageHeader />
       <main>

@@ -7,14 +7,6 @@ slug: /faq
 
 # FAQ
 
-## Do I need car cards or waybills?
-
-No. ModuOps schedules car types rather than individual cars, so there is nothing to track car by car. A trainlist or switch list tells the crew which car types to set out and where. If the work calls for a boxcar, any boxcar will do.
-
-## I already use car cards. What changes?
-
-Your crews work from one printed list per train instead of a stack of cards. You no longer have to match cards to cars before a session or turn waybills after it. The trade off is that ModuOps does not follow a specific car by its reporting marks. If following individual cars is the part you enjoy most, car cards may still be the better fit.
-
 ## Why do yards not show any cars when I select it on the Yard screen?
 
 This can happen when the yard is not included as an origination point for any train in the current layout file. Once the yard is added as an origin for a train, car types should be displayed.

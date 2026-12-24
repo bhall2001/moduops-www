@@ -6,7 +6,7 @@ sidebar_position: 1
 
 ## Tutorial Introduction
 
-Welcome to the ModuOps tutorial! In just 15 minutes, we'll explore the basics of this model railroad application. While this tutorial focuses on a basic layout, the concepts you learn here can be applied to larger setups. The goal is to equip you with the essential knowledge to use the application and adapt it to your own layout. By the end you'll have a printed trainlist a crew can run, with no car cards to make.
+Welcome to the ModuOps tutorial! In just 15 minutes, we'll explore the basics of this model railroad application. While this tutorial focuses on a basic layout, the concepts you learn here can be applied to larger setups. The goal is to equip you with the essential knowledge to use the application and adapt it to your own layout.
 
 The tutorial is organized into separate sections. On the left, you'll find a menu with each section listed. It's crucial to follow the steps in order for the tutorial to work seamlessly.
 

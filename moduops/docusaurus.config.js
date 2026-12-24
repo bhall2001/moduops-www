@@ -6,7 +6,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'ModuOps',
-  tagline: 'Prototypical operations. No car cards.',
+  tagline: 'Simple and Robust Model Railroad Operations',
   url: 'https://moduops.com',
   baseUrl: '/',
   onBrokenLinks: 'throw',

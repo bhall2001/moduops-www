@@ -1,6 +1,6 @@
 # Trainlists
 
-Trainlists documents guide crew members operating trains on the layout. Acting as a script, their purpose is to facilitate successful completion of tasks by providing a structured workflow. There are no car cards or waybills to carry. Everything the crew needs is on the trainlist.
+Trainlists documents guide crew members operating trains on the layout. Acting as a script, their purpose is to facilitate successful completion of tasks by providing a structured workflow.
 
 Designed with the operational challenges of modular layouts in mind, trainlists aim to streamline operations, especially in dynamic environments like train shows. They offer a clear overview of tasks to be performed, accommodating crew members of varying skill levels. The comprehensive nature of trainlists may seem verbose to some, but this intentional detail enhances crew performance.
 
